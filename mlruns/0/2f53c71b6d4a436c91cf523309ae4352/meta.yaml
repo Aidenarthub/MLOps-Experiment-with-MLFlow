@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/2f53c71b6d4a436c91cf523309ae4352/artifacts
+end_time: 1760608403454
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2f53c71b6d4a436c91cf523309ae4352
+run_name: upbeat-rook-137
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760608403126
+status: 3
+tags: []
+user_id: NITHIN

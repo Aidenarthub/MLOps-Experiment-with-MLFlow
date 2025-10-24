@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/f94250143a404ceda5d866c31c0b3e5b/artifacts
+end_time: 1760528300623
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f94250143a404ceda5d866c31c0b3e5b
+run_name: dapper-stork-412
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760528300564
+status: 3
+tags: []
+user_id: NITHIN

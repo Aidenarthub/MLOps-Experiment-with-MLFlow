@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/870158176190039858/fd5eebaac9404a6c906241e7bd79709b/artifacts
+end_time: 1760608721986
+entry_point_name: ''
+experiment_id: '870158176190039858'
+lifecycle_stage: active
+run_id: fd5eebaac9404a6c906241e7bd79709b
+run_name: likeable-pug-147
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760608721693
+status: 3
+tags: []
+user_id: NITHIN

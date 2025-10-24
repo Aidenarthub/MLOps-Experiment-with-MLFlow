@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e47e246d2d3c49be98f253a190e725ff/artifacts
+end_time: 1760527930397
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e47e246d2d3c49be98f253a190e725ff
+run_name: serious-foal-19
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760527930335
+status: 3
+tags: []
+user_id: NITHIN

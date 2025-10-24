@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0df8ea869c8141bcaf3806df29f2743c/artifacts
+end_time: 1760531545161
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0df8ea869c8141bcaf3806df29f2743c
+run_name: indecisive-koi-474
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760531544853
+status: 4
+tags: []
+user_id: NITHIN

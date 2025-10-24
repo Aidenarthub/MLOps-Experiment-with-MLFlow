@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/870158176190039858/ddf2551d1e52405c93468ad57133a3e0/artifacts
+end_time: 1760613157547
+entry_point_name: ''
+experiment_id: '870158176190039858'
+lifecycle_stage: active
+run_id: ddf2551d1e52405c93468ad57133a3e0
+run_name: illustrious-colt-151
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760613151148
+status: 3
+tags: []
+user_id: NITHIN

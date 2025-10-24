@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/870158176190039858/2e2ec736cefd45b4bfbe27c3a3e43592/artifacts
+end_time: 1761297057956
+entry_point_name: ''
+experiment_id: '870158176190039858'
+lifecycle_stage: active
+run_id: 2e2ec736cefd45b4bfbe27c3a3e43592
+run_name: sneaky-kite-149
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761297050166
+status: 3
+tags: []
+user_id: NITHIN

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/ba05fbb8cc4048768d1ad41e0f64854f/artifacts
+end_time: 1760531365822
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ba05fbb8cc4048768d1ad41e0f64854f
+run_name: dashing-bass-571
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760531365459
+status: 4
+tags: []
+user_id: NITHIN

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/348100072f2f43c1aaea6e88eef1c481/artifacts
+end_time: 1760531320563
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 348100072f2f43c1aaea6e88eef1c481
+run_name: dashing-mink-601
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760531318853
+status: 4
+tags: []
+user_id: NITHIN
